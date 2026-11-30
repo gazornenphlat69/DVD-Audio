@@ -9,7 +9,7 @@ name = "dvd_audio_grabber_ifo"
 path = "src/main.rs"
 
 [dependencies]
-eframe = "0.29"
+eframe = "0.37"
 image = { version = "0.25", default-features = false, features = ["png"] }
 rfd = "0.15"
 
