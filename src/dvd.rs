@@ -25,7 +25,7 @@ const PROGRESS_STEP: u64 = 4 << 20;
 /// Bytes of each track checked for an audio signature while scanning.
 const PROBE_BYTES: usize = 16 << 10;
 
-/// Bitrate for the MP3 and OGG files; the original's default (see MECHANICS.md).
+/// Bitrate for the MP3 and OGG files; the original's default.
 const CONVERT_BITRATE: &str = "128k";
 
 /// AC-3 bitrates in kbit/s, by frame size code / 2.

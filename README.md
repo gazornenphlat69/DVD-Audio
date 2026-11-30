@@ -42,6 +42,10 @@ cargo test
 
 The test that converts a real disc is skipped by default. To run it, set `DVD_AUDIO_TEST_FOLDER` to an `AUDIO_TS` folder and run `cargo test -- --ignored --nocapture`.
 
+### Screenshot option (developer aid)
+
+Run `dvd_audio_grabber_ifo.exe --screenshot <file.png>` to save a PNG of the main window and exit. It waits for the window to draw, saves the picture, and exits with an error if no picture arrives. It is intended for testing and documentation.
+
 ## Using it
 
 1. Drop a disc folder on the window, or click **Browse…**. The folder can be `AUDIO_TS`, `VIDEO_TS`, or the disc folder that contains them.

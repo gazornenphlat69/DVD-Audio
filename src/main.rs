@@ -21,7 +21,10 @@ const SHOT_FRAMES: u32 = 120;
 /// The formats in the menu, with the names shown to the person.
 const FORMATS: [(dvd::Format, &str); 6] = [
     (dvd::Format::Mkv, "MKV (one file per track)"),
-    (dvd::Format::Raw, "Raw streams (.ac3, .dts, .mpa, .pcm)"),
+    (
+        dvd::Format::Raw,
+        "Raw streams (.ac3, .dts, .mpa, .pcm, .mlp, .thd)",
+    ),
     (dvd::Format::Wav, "WAV (16 and 24-bit PCM need no ffmpeg)"),
     (dvd::Format::Mp3, "MP3 (needs ffmpeg)"),
     (dvd::Format::Ogg, "OGG (needs ffmpeg)"),

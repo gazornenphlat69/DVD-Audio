@@ -1,1 +1,5 @@
 /target
+
+# Screenshots written with --screenshot
+*.png
+!icon/*.png
