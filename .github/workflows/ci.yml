@@ -28,7 +28,7 @@ jobs:
         run: cargo test --locked
 
       - name: Upload the program
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: dvd_audio_grabber
           path: target/release/dvd_audio_grabber_ifo.exe
